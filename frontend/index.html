@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DERM EDGE POS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="backend/supabase.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card" id="authSection">
+
+    <h1>DERMEDGE POS</h1>
+    <p id="formTitle">Login</p>
+
+    <form id="authForm">
+        <input type="text" id="fullName" placeholder="Full Name (Signup only)">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password (Signup only)">
+
+        <button type="submit" id="submitBtn">Login</button>
+        <p class="message" id="message"></p>
+    </form>
+
+    <p class="switch">
+        <span id="toggleText">Don't have an account?</span>
+        <a href="#" id="toggleMode">Sign Up</a>
+    </p>
+</div>
+
+
+<div class="dashboard hidden" id="dashboardSection">
+    <header>
+        <h2>Welcome, <span id="userName"></span></h2>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <div class="grid">
+        <div class="box">💰 Sales</div>
+        <div class="box">📦 Products</div>
+        <div class="box">👥 Customers</div>
+        <div class="box">📊 Reports</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
